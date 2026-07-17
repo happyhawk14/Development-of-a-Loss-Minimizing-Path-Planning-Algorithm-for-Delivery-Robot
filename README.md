@@ -1,0 +1,1 @@
+# Development-of-a-Loss-Minimizing-Path-Planning-Algorithm-for-Delivery-Robot
